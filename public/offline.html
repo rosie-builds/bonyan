@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>غير متصل — Bonyan</title>
+<link rel="stylesheet" href="/bonyan/fonts/fonts.css" />
+<style>
+  :root { --navy:#101f2e; --paper:#faf8f4; --muted:#5a6b7b; --line:#e3ded4; --copper:#a4522a; }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; background:var(--paper); color:var(--navy); display:grid; place-items:center;
+         font-family:'IBM Plex Sans Arabic','Segoe UI',Tahoma,sans-serif; padding:28px; }
+  .box { max-width:520px; display:grid; gap:18px; text-align:center; justify-items:center; }
+  .icon { width:64px; height:64px; border-radius:50%; background:#f2eee7; display:grid; place-items:center; }
+  h1 { font-size:1.4rem; margin:0; font-weight:600; }
+  p { margin:0; color:var(--muted); line-height:1.9; font-size:.95rem; }
+  .en { direction:ltr; font-family:'IBM Plex Sans','Segoe UI',sans-serif; font-size:.88rem; line-height:1.7; color:#7c8b98; border-top:1px solid var(--line); padding-top:16px; }
+  button { margin-top:8px; padding:11px 22px; border-radius:8px; border:0; background:var(--navy); color:#fff; font:inherit; font-weight:600; font-size:.9rem; cursor:pointer; }
+  button:hover { background:var(--copper); }
+  a { color:var(--copper); }
+</style>
+</head>
+<body>
+<div class="box">
+  <div class="icon">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#a4522a" stroke-width="1.6" stroke-linecap="round">
+      <path d="M3 8.5a15 15 0 0 1 18 0" />
+      <path d="M6.5 12.5a10 10 0 0 1 11 0" />
+      <path d="M10 16.5a5 5 0 0 1 4 0" />
+      <circle cx="12" cy="20" r="1" fill="#a4522a" stroke="none" />
+      <path d="m4 4 16 16" stroke="#101f2e" stroke-width="1.4" />
+    </svg>
+  </div>
+  <h1>مفيش اتصال بالإنترنت</h1>
+  <p>الصفحة اللي بتحاول تفتحها محتاجة اتصال. باقي الصفحات اللي زرتها قبل كده متاحة، وباقي المحتوى هيرجع أول ما الشبكة ترجع.</p>
+  <button onclick="location.reload()">حاول تاني</button>
+  <p><a href="/bonyan/ar/">الرئيسية</a> · <a href="/bonyan/ar/services/">الخدمات</a></p>
+  <div class="en">
+    <strong>You are offline.</strong><br />
+    This page needs a connection. Pages you visited before are still available, and everything else comes back when the network does.
+  </div>
+</div>
+</body>
+</html>

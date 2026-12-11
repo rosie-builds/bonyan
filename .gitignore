@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+qa-pages.mjs
+qa-shots.mjs
+qa-flow.mjs
+qa.mjs
+.DS_Store
